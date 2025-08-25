@@ -1,0 +1,10 @@
+version: "3.8"
+services:
+  hidden-admin:
+    build: .
+    container_name: htb-hidden-admin
+    environment:
+      - FLAG=HTB{SQLi_bypass_admin_panel}
+    ports:
+      - "1337:1337"
+    restart: unless-stopped

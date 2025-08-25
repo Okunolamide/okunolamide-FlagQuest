@@ -1,0 +1,43 @@
+{
+  "pack": "Flag Quest: Beginner\u2019s Run",
+  "author": "OLAMIDE",
+  "contact": "n/a",
+  "license": "For educational use only. Do not expose vulnerable services to the public internet.",
+  "challenges": [
+    {
+      "name": "Hidden Admin Panel",
+      "category": "Web",
+      "difficulty": "Easy",
+      "flag": "HTB{SQLi_bypass_admin_panel}",
+      "path": "01-web-hidden-admin"
+    },
+    {
+      "name": "The Encrypted Note",
+      "category": "Crypto",
+      "difficulty": "Very Easy",
+      "flag": "HTB{rot13_reveals_the_truth}",
+      "path": "02-crypto-encrypted-note"
+    },
+    {
+      "name": "Secret in the Image",
+      "category": "Forensics",
+      "difficulty": "Easy",
+      "flag": "HTB{png_trailing_secret_found}",
+      "path": "03-forensics-secret-image"
+    },
+    {
+      "name": "Suspicious Traffic",
+      "category": "Networking",
+      "difficulty": "Easy/Medium",
+      "flag": "HTB{follow_the_stream}",
+      "path": "04-networking-suspicious-traffic"
+    },
+    {
+      "name": "Find Me (Simulated OSINT)",
+      "category": "OSINT",
+      "difficulty": "Medium",
+      "flag": "HTB{commit_the_flag}",
+      "path": "05-osint-find-me"
+    }
+  ]
+}

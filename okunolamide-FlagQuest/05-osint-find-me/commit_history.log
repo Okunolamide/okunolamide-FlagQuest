@@ -1,0 +1,5 @@
+commit 1a2b3c: "initial commit"
+commit d3f4e5: "chore: add docs"
+commit 9c8b7a: "docs: README updates"
+diff --git a/README.md b/README.md
++ NOTE: remember HTB{commit_the_flag}
